@@ -1,7 +1,6 @@
 ---
 name: review
 description: Perform a multi-agent codebase review by spinning up parallel review agents across multiple dimensions (1 + 7×N agents per run). Use when the user asks to review, assess, audit, or evaluate a codebase or project. Accepts an optional PR number and/or free-form guidance text to focus the review.
-disable-model-invocation: true
 argument-hint: "[PR-number] [guidance text...]"
 allowed-tools:
   - Bash(git remote -v)
